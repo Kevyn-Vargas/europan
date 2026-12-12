@@ -41,10 +41,10 @@
         },
         {
           "id": 106,
-          "name": "Zar Cosacca 1847'",
+          "name": "Zar Cosacca 1846'",
           "description": "Pecorino Romano D.O.P. cubos & fino cottura, Pomodorino Rossi e Gialli filetti (Tomate), Albahaca, Orégano, AOVE.",
           "price": 44500,
-          "image": ""
+          "image": "foods/margheritas/zar-cosacca-1846.JPG"
         },
         {
           "id": 107,
@@ -106,7 +106,7 @@
           "name": "Mía Innamorata ~ Pizza Rosé",
           "description": "Nduja Italiana (picante), Gorgonzola D.O.P. (Azul It) fino cottura, Cebolla, Albahaca, Mozzarella, Parmesano.",
           "price": 44500,
-          "image": "foods/clasicas/mia-innamorata.jpg"
+          "image": "foods/clasicas/mia-inamorata.HEIC"
         },
         {
           "id": 219,
